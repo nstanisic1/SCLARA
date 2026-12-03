@@ -1,0 +1,269 @@
+{
+  "schema": "SCLARA-chronology-benchmarks-1",
+  "scope": "Fixed historical simulation using the previously selected posthole–hearth score. These experiments assess that design, rather than independently validating the seven-family archaeological measurements or historical lineage continuity.",
+  "source_sha256": {
+    "benchmarks.sqlite": "b747b5edb7df92761e64278193a5631e499859b7725c7a9119b26e8b8a449214"
+  },
+  "period_identification": [
+    {
+      "condition": "Pre2800_0.4",
+      "label": "4000–2800 BCE",
+      "datasets": 400,
+      "correct_count": 59,
+      "wrong_count": 0,
+      "estimate": 0.1475,
+      "lower_95": 0.1161055571050416,
+      "upper_95": 0.18560085451773328
+    },
+    {
+      "condition": "Late_Neolithic_0.4",
+      "label": "Late Neolithic",
+      "datasets": 400,
+      "correct_count": 53,
+      "wrong_count": 0,
+      "estimate": 0.1325,
+      "lower_95": 0.10274473201637832,
+      "upper_95": 0.16924705882438698
+    },
+    {
+      "condition": "Early_Bronze_0.4",
+      "label": "Early Bronze Age",
+      "datasets": 400,
+      "correct_count": 23,
+      "wrong_count": 0,
+      "estimate": 0.0575,
+      "lower_95": 0.038617261729224514,
+      "upper_95": 0.08480142520149289
+    },
+    {
+      "condition": "Migration_0.4",
+      "label": "Migration period",
+      "datasets": 400,
+      "correct_count": 40,
+      "wrong_count": 0,
+      "estimate": 0.1,
+      "lower_95": 0.07429885168964503,
+      "upper_95": 0.13331126079009953
+    },
+    {
+      "condition": "recording_Migration",
+      "label": "Selective recording",
+      "datasets": 400,
+      "correct_count": 0,
+      "wrong_count": 0,
+      "estimate": 0.0,
+      "lower_95": 0.0,
+      "upper_95": 0.009512640599680667
+    }
+  ],
+  "predictive_comparison": [
+    {
+      "condition": "null",
+      "label": "Null",
+      "reference_model": "geography",
+      "datasets": 1000,
+      "mean_difference": -0.01046492741660747,
+      "monte_carlo_se": 9.175713173243525e-05
+    },
+    {
+      "condition": "null",
+      "label": "Null",
+      "reference_model": "pooled",
+      "datasets": 1000,
+      "mean_difference": -0.007750052109032017,
+      "monte_carlo_se": 9.070821402258337e-05
+    },
+    {
+      "condition": "Pre2800_0.2",
+      "label": "Pre 0.2",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.008532756855845746,
+      "monte_carlo_se": 0.00014874480800319232
+    },
+    {
+      "condition": "Pre2800_0.2",
+      "label": "Pre 0.2",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.006626717662962791,
+      "monte_carlo_se": 0.0001469814334258287
+    },
+    {
+      "condition": "Late_Neolithic_0.2",
+      "label": "LN 0.2",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.008892207146379299,
+      "monte_carlo_se": 0.0001431749565817686
+    },
+    {
+      "condition": "Late_Neolithic_0.2",
+      "label": "LN 0.2",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.006429210816630448,
+      "monte_carlo_se": 0.00014186620181367752
+    },
+    {
+      "condition": "Early_Bronze_0.2",
+      "label": "EB 0.2",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.009293601578041641,
+      "monte_carlo_se": 0.00014479510318836445
+    },
+    {
+      "condition": "Early_Bronze_0.2",
+      "label": "EB 0.2",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.006871730190732148,
+      "monte_carlo_se": 0.00014014804938986534
+    },
+    {
+      "condition": "Migration_0.2",
+      "label": "Mig 0.2",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.009602013517428256,
+      "monte_carlo_se": 0.00013932147837464174
+    },
+    {
+      "condition": "Migration_0.2",
+      "label": "Mig 0.2",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.0070257314803015385,
+      "monte_carlo_se": 0.00013796207250865163
+    },
+    {
+      "condition": "Pre2800_0.4",
+      "label": "Pre 0.4",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.0035898625759500364,
+      "monte_carlo_se": 0.00015637599851585392
+    },
+    {
+      "condition": "Pre2800_0.4",
+      "label": "Pre 0.4",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.003680989146278297,
+      "monte_carlo_se": 0.00015366305006710005
+    },
+    {
+      "condition": "Late_Neolithic_0.4",
+      "label": "LN 0.4",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.004655641992062693,
+      "monte_carlo_se": 0.0001403543096106191
+    },
+    {
+      "condition": "Late_Neolithic_0.4",
+      "label": "LN 0.4",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.0029507435180199434,
+      "monte_carlo_se": 0.00013722095040381808
+    },
+    {
+      "condition": "Early_Bronze_0.4",
+      "label": "EB 0.4",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.00569136142866056,
+      "monte_carlo_se": 0.00015467500083428992
+    },
+    {
+      "condition": "Early_Bronze_0.4",
+      "label": "EB 0.4",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.003724997768663101,
+      "monte_carlo_se": 0.00014962900979575554
+    },
+    {
+      "condition": "Migration_0.4",
+      "label": "Mig 0.4",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.006259288226501584,
+      "monte_carlo_se": 0.0001506629200848829
+    },
+    {
+      "condition": "Migration_0.4",
+      "label": "Mig 0.4",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.0037401592738859043,
+      "monte_carlo_se": 0.00014924841381584635
+    },
+    {
+      "condition": "shared_equal",
+      "label": "Equal 0.2",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.0030492088200069455,
+      "monte_carlo_se": 0.0001399517480687406
+    },
+    {
+      "condition": "shared_equal",
+      "label": "Equal 0.2",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.004229920960485049,
+      "monte_carlo_se": 0.00013885587584248316
+    },
+    {
+      "condition": "pooled",
+      "label": "Pooled 0.4",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.006572306351477808,
+      "monte_carlo_se": 0.00014384417241937675
+    },
+    {
+      "condition": "pooled",
+      "label": "Pooled 0.4",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.01032669592323834,
+      "monte_carlo_se": 0.00014322430469943973
+    },
+    {
+      "condition": "recording_null",
+      "label": "Selective recording / null",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.009663553581204609,
+      "monte_carlo_se": 0.00012876385569343744
+    },
+    {
+      "condition": "recording_null",
+      "label": "Selective recording / null",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.0071559191365646565,
+      "monte_carlo_se": 0.00013017854999726816
+    },
+    {
+      "condition": "recording_Migration",
+      "label": "Selective recording / Mig",
+      "reference_model": "geography",
+      "datasets": 400,
+      "mean_difference": -0.009415275663753084,
+      "monte_carlo_se": 0.0001457971661305835
+    },
+    {
+      "condition": "recording_Migration",
+      "label": "Selective recording / Mig",
+      "reference_model": "pooled",
+      "datasets": 400,
+      "mean_difference": -0.007042373077535955,
+      "monte_carlo_se": 0.00014023417418266396
+    }
+  ]
+}

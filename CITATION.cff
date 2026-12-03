@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the software version used and the original data sources listed in SOURCES.tsv."
+type: software
+doi: "10.5281/zenodo.24787941"
+title: "SCLARA: Spatial Concordance Between Paternal Lineages and Stratified Archaeological Records"
+version: "2026.12.03.1"
+date-released: "2026-12-03"
+authors:
+  - family-names: "Stanisic"
+    given-names: "Nemanja"
+    affiliation: "Singidunum University, Belgrade, Serbia"
+    email: "nstanisic@singidunum.ac.rs"
+license: MIT
+keywords:
+  - archaeology
+  - spatial analysis
+  - genetic genealogy
+  - reproducibility

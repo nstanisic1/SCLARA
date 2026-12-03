@@ -1,0 +1,118 @@
+{
+  "grids": [
+    {
+      "offset_km": 0,
+      "designs": [
+        {
+          "width_km": 200,
+          "pooled_ranges_verified": true,
+          "direct": {
+            "eligible_cells": 13,
+            "full": {
+              "positive_overlap": 13,
+              "at_least_one_reference_sd": 6
+            },
+            "middle_80_percent": {
+              "positive_overlap": 12,
+              "at_least_one_reference_sd": 1
+            }
+          },
+          "consensus": {
+            "eligible_cells": 13,
+            "full": {
+              "positive_overlap": 13,
+              "at_least_one_reference_sd": 6
+            },
+            "middle_80_percent": {
+              "positive_overlap": 13,
+              "at_least_one_reference_sd": 4
+            }
+          }
+        },
+        {
+          "width_km": 100,
+          "pooled_ranges_verified": true,
+          "direct": {
+            "eligible_cells": 24,
+            "full": {
+              "positive_overlap": 22,
+              "at_least_one_reference_sd": 3
+            },
+            "middle_80_percent": {
+              "positive_overlap": 22,
+              "at_least_one_reference_sd": 1
+            }
+          },
+          "consensus": {
+            "eligible_cells": 24,
+            "full": {
+              "positive_overlap": 22,
+              "at_least_one_reference_sd": 7
+            },
+            "middle_80_percent": {
+              "positive_overlap": 22,
+              "at_least_one_reference_sd": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "offset_km": 100,
+      "designs": [
+        {
+          "width_km": 200,
+          "pooled_ranges_verified": true,
+          "direct": {
+            "eligible_cells": 10,
+            "full": {
+              "positive_overlap": 10,
+              "at_least_one_reference_sd": 5
+            },
+            "middle_80_percent": {
+              "positive_overlap": 10,
+              "at_least_one_reference_sd": 2
+            }
+          },
+          "consensus": {
+            "eligible_cells": 10,
+            "full": {
+              "positive_overlap": 10,
+              "at_least_one_reference_sd": 7
+            },
+            "middle_80_percent": {
+              "positive_overlap": 10,
+              "at_least_one_reference_sd": 4
+            }
+          }
+        },
+        {
+          "width_km": 100,
+          "pooled_ranges_verified": true,
+          "direct": {
+            "eligible_cells": 24,
+            "full": {
+              "positive_overlap": 22,
+              "at_least_one_reference_sd": 3
+            },
+            "middle_80_percent": {
+              "positive_overlap": 22,
+              "at_least_one_reference_sd": 1
+            }
+          },
+          "consensus": {
+            "eligible_cells": 24,
+            "full": {
+              "positive_overlap": 22,
+              "at_least_one_reference_sd": 7
+            },
+            "middle_80_percent": {
+              "positive_overlap": 22,
+              "at_least_one_reference_sd": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

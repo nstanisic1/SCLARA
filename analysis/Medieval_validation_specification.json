@@ -1,0 +1,49 @@
+{
+  "version": "2026-11-19",
+  "scope": "The specified Swedish medieval profile compares R1b-U106 with R1a-Z284. Original estimates and archaeological loadings were known when this outcome-informed specification was written. It defines a methodological comparison and sensitivity assessment.",
+  "period_years_CE": [
+    1050,
+    1520
+  ],
+  "focal_lineages": [
+    "R1b_U106",
+    "R1a_Z284"
+  ],
+  "source_method": {
+    "reference": "The comparison uses the source-reviewed later-period cohort, its archaeological period-eligibility decisions and 64 paired location realizations.",
+    "source_order": "Feature order follows the archived later-period configuration. Stored score projections are checked against the retained transformations before calculation of the additional scores.",
+    "reference_weight": "One equal total weight per reconciled paternal unit, shared equally by its distinct localities."
+  },
+  "focal_profile": {
+    "name": "Medieval ovens, wells and postholes relative to tar production",
+    "positive_indicators": [
+      "oven_unspecified",
+      "well",
+      "posthole"
+    ],
+    "negative_indicator": "tar_kiln",
+    "measurement_rule": "Each eligible relative-proximity profile contains all three positive indicators, with tar kilns the most negatively associated feature. Their relationship is assessed on the equal-unit geographic reference and on both regional grids. Charcoal is not a required shared indicator and is excluded from the common profile name.",
+    "archaeological_examples": "The Uppsala brick kiln and Leksand tar context illustrate the activities represented by the features and the different dates of neighbouring remains. A numerical contribution requires an identified source, sampled material and eligibility within the stated period.",
+    "consensus": "Eligible scores are centred and scaled on the full later cohort with equal unit weights. One recipe per kernel receives equal weight; their mean is standardized once. Weighted correlations, representation of each recipe and reconstructed contributions describe the consensus. The original profiles and their individual lineage contrasts are also reported.",
+    "meaning_limit": "An oven may represent a craft activity, a posthole need not establish a building function, and the relative score reports measured proximity across multiple sites."
+  },
+  "comparison_models": {
+    "baseline": "All models share the environmental and recording controls, regional terms and standardized mean of the two recipe-level archaeological opportunity controls.",
+    "direct_score": "The direct score uses exponential relative proximities to ovens, wells, postholes and tar kilns. Each variable is standardized on the full equal-unit reference. The score is the mean of the first three variables minus tar-kiln proximity, standardized once.",
+    "focal_profile": "The focal-profile model adds the eligible consensus to the baseline.",
+    "joint": "The joint model adds the consensus and a separate charcoal-production score to the same baseline. The latter is the mean of standardized exponential relative proximities to charcoal pits and platforms, standardized once. Predictor overlap qualifies the interpretation of their adjusted coefficients.",
+    "inference": "Each unit’s log-likelihood contribution is the logarithm of the mean category probability across its localities. Coefficients have category-symmetric Gaussian priors. All eight categories remain represented, with one contribution per unit. Spatial terms use the common-period regional prior. Conditional modes and inverse-Hessian intervals are approximations. Posterior sampling of the focal and joint models follows measurement and fit checks."
+  },
+  "geographical_support": {
+    "projection": "The geographic comparison uses archived metric coordinates and 200 km square cells at offsets of 0 and 100,000 m.",
+    "eligibility": "Eligible units have centroid cells containing at least two distinct dependence blocks from each focal lineage. All localities of an eligible unit remain in the fit. Bundle spans and entry into eligible cells from other localities describe geographic support.",
+    "regional_controls": "Location-level regional intercepts and exposure centres use the same equal-unit within-region reference on each grid. Unit membership, locality weights, controls and scaling are identical across models within a grid.",
+    "local_coverage": "Coverage at both poles is the number of units with at least one locality whose mean exponential target proximity is at least exp(-75/50) for tar and at least one of ovens, wells or postholes. The effect is expressed over score values observed in both focal lineages.",
+    "dependence": "Crossed weights apply to whole units through geographic cells and broader branch blocks. The seed pair and weights are shared across models. These sensitivity distributions are distinct from posterior uncertainty. Archaeological-site and branch-block contributions describe the support for the comparison."
+  },
+  "evaluation": {
+    "comparison": "Models are compared using the same held-out branch blocks within the represented regions. Interpretation is restricted to observed geographical and score overlap. Unit-level category probabilities are evaluated by log loss, including the distribution of differences across branch blocks. Prediction is a separate diagnostic of the measurement and association analysis.",
+    "decision": "The direct score is the simpler comparison. The additional contribution of the consensus is evaluated on the same observations. Attenuation, disagreement and unresolved joint effects remain reported outcomes. The archaeological definition is held fixed throughout these comparisons.",
+    "comparison_scope": "The specified family comprises four models, two grids and the shared dependence assessments. Unsupported comparisons are reported. File-identity and numerical-implementation checks are distinct from scientific sensitivity analyses."
+  }
+}

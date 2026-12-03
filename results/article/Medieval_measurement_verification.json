@@ -1,0 +1,192 @@
+{
+  "inputs": {
+    "source_specification": "eb8961d860747a854c3873e7f0dab5b52d7f9f47b5eb8efae46d6bd2adca731d",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "5e85a1a353b5ebcd0bdfb1293a29f417bb231b4714f5864c2ac31a5aea1459ec"
+  },
+  "profile_recipes": [
+    {
+      "index": 0,
+      "kernel": "exponential",
+      "axis_id": "Medieval|relative|exponential|block_balanced|2|unrotated|2",
+      "all_feature_correlations": {
+        "burnt_layer": -0.080256158710666,
+        "cellar": -0.15681974380750413,
+        "charcoal_layer": -0.1068891599922305,
+        "charcoal_pit": -0.35239855198364006,
+        "charcoal_platform": -0.20084779490394788,
+        "clearance_cairn": 0.21678941860082013,
+        "cooking_pit": -0.15457670900212958,
+        "cultivation_layer": -0.12549644158330928,
+        "cultural_layer": 0.059915646504545235,
+        "cut": -0.17096024363250384,
+        "floor_layer": 0.27975400643972104,
+        "forge_hearth": -0.06324185638590514,
+        "hearth": 0.3351767306273978,
+        "layer": -0.16403262210029348,
+        "oven_unspecified": 0.6018374513467704,
+        "pit": 0.3093721943630182,
+        "posthole": 0.48360875420303695,
+        "refuse_pit": 0.16061610917244498,
+        "slag_heap": -0.24375033347283948,
+        "stone_setting": -0.1373607963326284,
+        "stone_wall_line": -0.16102757386902666,
+        "tar_kiln": -0.4641632109252878,
+        "terrace_edge": 0.043695811504786033,
+        "trench": -0.11016223480839035,
+        "well": 0.5024481948191812,
+        "wooden_floor": -0.11376061459336692
+      },
+      "maximum_score_reconstruction_error": 0.0
+    },
+    {
+      "index": 1,
+      "kernel": "gaussian",
+      "axis_id": "Medieval|relative|gaussian|block_balanced|3|varimax|2",
+      "all_feature_correlations": {
+        "burnt_layer": 0.3086097865865791,
+        "cellar": 0.08503436058266478,
+        "charcoal_layer": 0.3160585525737011,
+        "charcoal_pit": -0.029636734850586,
+        "charcoal_platform": -0.049353320384512754,
+        "clearance_cairn": 0.5175941679620945,
+        "cooking_pit": 0.3323565444330303,
+        "cultivation_layer": 0.11629506523219035,
+        "cultural_layer": 0.2027028087766381,
+        "cut": 0.2064462128483644,
+        "floor_layer": 0.5556128121004709,
+        "forge_hearth": 0.2803854457907106,
+        "hearth": 0.5383141252454494,
+        "layer": 0.08100933667809046,
+        "oven_unspecified": 0.8610991107422065,
+        "pit": 0.4074200798277419,
+        "posthole": 0.5948779648038742,
+        "refuse_pit": 0.18987032245737903,
+        "slag_heap": -0.047190267591102626,
+        "stone_setting": 0.28639169412244075,
+        "stone_wall_line": 0.2981603894514096,
+        "tar_kiln": -0.37974422011130077,
+        "terrace_edge": 0.3856553606311436,
+        "trench": 0.128573624379928,
+        "well": 0.6839994252371426,
+        "wooden_floor": 0.37520349399857605
+      },
+      "maximum_score_reconstruction_error": 0.0
+    }
+  ],
+  "consensus_information": {
+    "recipe_correlation": 0.8587709697598562,
+    "recipe_fraction_explained": [
+      0.9293854848799283,
+      0.9293854848799286
+    ]
+  },
+  "direct_profile_correlation": 0.9088432390520575,
+  "charcoal_profile_correlation": -0.29377842769528306,
+  "archaeological_support": [
+    {
+      "feature_id": "charcoal_pit",
+      "sites": 18,
+      "positions": 18,
+      "source_groups": 18,
+      "counties": 9,
+      "largest_county_share": 0.2222222222222222
+    },
+    {
+      "feature_id": "charcoal_platform",
+      "sites": 6,
+      "positions": 6,
+      "source_groups": 5,
+      "counties": 4,
+      "largest_county_share": 0.3333333333333333
+    },
+    {
+      "feature_id": "oven_unspecified",
+      "sites": 20,
+      "positions": 20,
+      "source_groups": 20,
+      "counties": 10,
+      "largest_county_share": 0.2
+    },
+    {
+      "feature_id": "posthole",
+      "sites": 89,
+      "positions": 89,
+      "source_groups": 91,
+      "counties": 15,
+      "largest_county_share": 0.20224719101123595
+    },
+    {
+      "feature_id": "tar_kiln",
+      "sites": 6,
+      "positions": 6,
+      "source_groups": 7,
+      "counties": 4,
+      "largest_county_share": 0.3333333333333333
+    },
+    {
+      "feature_id": "well",
+      "sites": 8,
+      "positions": 8,
+      "source_groups": 8,
+      "counties": 4,
+      "largest_county_share": 0.375
+    }
+  ],
+  "units": 1339,
+  "locality_rows": 1599,
+  "distinct_positions": 1404,
+  "geographic_support": [
+    {
+      "offset_metres": 0,
+      "shared_cells": 13,
+      "units": 1182,
+      "locality_rows": 1427,
+      "cross_cell_units": 102,
+      "focal_lineage_support": {
+        "R1b_U106": {
+          "units": 145,
+          "proxy_blocks": 36,
+          "units_with_both_poles": 24
+        },
+        "R1a_Z284": {
+          "units": 142,
+          "proxy_blocks": 21,
+          "units_with_both_poles": 28
+        }
+      },
+      "recipe_correlation_on_matched_support": 0.8358279118861879
+    },
+    {
+      "offset_metres": 100000,
+      "shared_cells": 11,
+      "units": 1243,
+      "locality_rows": 1482,
+      "cross_cell_units": 86,
+      "focal_lineage_support": {
+        "R1b_U106": {
+          "units": 152,
+          "proxy_blocks": 37,
+          "units_with_both_poles": 24
+        },
+        "R1a_Z284": {
+          "units": 144,
+          "proxy_blocks": 20,
+          "units_with_both_poles": 28
+        }
+      },
+      "recipe_correlation_on_matched_support": 0.8540925971244404
+    }
+  ],
+  "historical_inputs": {
+    "source_specification": "5dc724a8305340f5ccccb296e77887de9d99227158e384846b3707d5af80aa1a",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "b8408fe72f66d99e0949e27b4de5a75ccd783e4dc95b322c6648c9006a93789c"
+  }
+}

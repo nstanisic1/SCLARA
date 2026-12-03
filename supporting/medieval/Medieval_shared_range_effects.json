@@ -1,0 +1,109 @@
+{
+  "quantity": "U106 relative to Z284 odds ratio for two otherwise comparable localities",
+  "scope": "Transformations of existing conditional estimates. The approximate intervals condition on the observed widths.",
+  "width_rule": "Each paternal unit contributes a mean direct score within a locality cell. Eligible cells contain at least two broader paternal blocks per focal lineage. Shared width is the intersection of their 10th-to-90th percentile score ranges, with disjoint ranges assigned width zero. Eligible cells receive equal weight.",
+  "input_hashes": {
+    "source_specification": "eb8961d860747a854c3873e7f0dab5b52d7f9f47b5eb8efae46d6bd2adca731d",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "5e85a1a353b5ebcd0bdfb1293a29f417bb231b4714f5864c2ac31a5aea1459ec"
+  },
+  "aggregate_reference_sha256": {
+    "Medieval_comparison_modes.json": "45e101d0c141dd672c24c478cbc4e00efac5ebc7fc7418fd204f1836fca5a954",
+    "Medieval_score_overlap.json": "b6cd1ca381e15931939cc66c2cbb08e999b7e9f9c77fb2a76144f169f128202a"
+  },
+  "grids": [
+    {
+      "grid_offset_km": 0,
+      "cell_width_km": 200,
+      "eligible_locality_cells": 13,
+      "positive_shared_range_cells": 12,
+      "cells_with_at_least_one_reference_sd": 1,
+      "median_shared_direct_score_width_reference_sd": 0.6260888354225771,
+      "cells_with_shared_range_at_least_median": 7,
+      "direct_conditional_estimate": {
+        "mode": 0.6872120071012873,
+        "standard_error": 0.23537983745616467,
+        "approximate_interval_95": [
+          0.22587600300031252,
+          1.1485480112022621
+        ]
+      },
+      "consensus_conditional_estimate": {
+        "mode": 0.744135683656332,
+        "standard_error": 0.2250438918668062,
+        "approximate_interval_95": [
+          0.30305776065666545,
+          1.1852136066559984
+        ]
+      },
+      "odds_at_median_shared_width": {
+        "odds_ratio": 1.5376507508332538,
+        "approximate_interval_95": [
+          1.1519065551567718,
+          2.052570862587273
+        ]
+      },
+      "odds_at_one_reference_sd": {
+        "odds_ratio": 1.9881648097785847,
+        "approximate_interval_95": [
+          1.2534202352934363,
+          3.153610576517087
+        ]
+      }
+    },
+    {
+      "grid_offset_km": 100,
+      "cell_width_km": 200,
+      "eligible_locality_cells": 10,
+      "positive_shared_range_cells": 10,
+      "cells_with_at_least_one_reference_sd": 2,
+      "median_shared_direct_score_width_reference_sd": 0.561506810708224,
+      "cells_with_shared_range_at_least_median": 5,
+      "direct_conditional_estimate": {
+        "mode": 0.5881963607749059,
+        "standard_error": 0.21145155349152606,
+        "approximate_interval_95": [
+          0.1737589314564701,
+          1.0026337900933417
+        ]
+      },
+      "consensus_conditional_estimate": {
+        "mode": 0.6341244039723886,
+        "standard_error": 0.21029817539526302,
+        "approximate_interval_95": [
+          0.22194755418318568,
+          1.0463012537615914
+        ]
+      },
+      "odds_at_median_shared_width": {
+        "odds_ratio": 1.3913524540327962,
+        "approximate_interval_95": [
+          1.1024851109431364,
+          1.7559072971851963
+        ]
+      },
+      "odds_at_one_reference_sd": {
+        "odds_ratio": 1.8007376036572862,
+        "approximate_interval_95": [
+          1.1897687154350822,
+          2.725450648649465
+        ]
+      }
+    }
+  ],
+  "historical_input_hashes": {
+    "source_specification": "5dc724a8305340f5ccccb296e77887de9d99227158e384846b3707d5af80aa1a",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "b8408fe72f66d99e0949e27b4de5a75ccd783e4dc95b322c6648c9006a93789c"
+  },
+  "historical_aggregate_reference_sha256": {
+    "Medieval_comparison_modes.json": "2071fd323e8c54605be79da975216bbf788f231259b1f31b66154aa941dc1559",
+    "Medieval_score_overlap.json": "b6cd1ca381e15931939cc66c2cbb08e999b7e9f9c77fb2a76144f169f128202a"
+  }
+}

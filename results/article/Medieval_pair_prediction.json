@@ -1,0 +1,95 @@
+{
+  "method": "Conditional binary scores calculated from held-out eight-category probabilities after averaging each paternal unit over its retained localities.",
+  "input_hashes": {
+    "source_specification": "eb8961d860747a854c3873e7f0dab5b52d7f9f47b5eb8efae46d6bd2adca731d",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "5e85a1a353b5ebcd0bdfb1293a29f417bb231b4714f5864c2ac31a5aea1459ec"
+  },
+  "grids": [
+    {
+      "grid_offset_m": 0,
+      "positive_category": 4,
+      "negative_category": 3,
+      "units": 287,
+      "proxy_blocks": 57,
+      "models": {
+        "baseline": {
+          "mean_unit_log_loss": 0.7712024903252905,
+          "mean_unit_brier_score": 0.28331667809970856,
+          "auc": 0.4618746964545896,
+          "equal_block_log_loss_change_from_baseline": 0.0,
+          "blocks_with_lower_loss": 0
+        },
+        "direct": {
+          "mean_unit_log_loss": 0.7542214704490836,
+          "mean_unit_brier_score": 0.2763490439029762,
+          "auc": 0.49907722195240406,
+          "equal_block_log_loss_change_from_baseline": -0.019291257427878034,
+          "blocks_with_lower_loss": 34
+        },
+        "profile": {
+          "mean_unit_log_loss": 0.7506746510406707,
+          "mean_unit_brier_score": 0.2748567679968005,
+          "auc": 0.5011656143759107,
+          "equal_block_log_loss_change_from_baseline": -0.017178778792430446,
+          "blocks_with_lower_loss": 36
+        },
+        "joint": {
+          "mean_unit_log_loss": 0.7671261772464193,
+          "mean_unit_brier_score": 0.28152671594965784,
+          "auc": 0.4840699368625546,
+          "equal_block_log_loss_change_from_baseline": -0.007902817520730708,
+          "blocks_with_lower_loss": 34
+        }
+      }
+    },
+    {
+      "grid_offset_m": 100000,
+      "positive_category": 4,
+      "negative_category": 3,
+      "units": 296,
+      "proxy_blocks": 57,
+      "models": {
+        "baseline": {
+          "mean_unit_log_loss": 0.7844970499243596,
+          "mean_unit_brier_score": 0.2900974582828205,
+          "auc": 0.4416346856725146,
+          "equal_block_log_loss_change_from_baseline": 0.0,
+          "blocks_with_lower_loss": 0
+        },
+        "direct": {
+          "mean_unit_log_loss": 0.7781242009696309,
+          "mean_unit_brier_score": 0.28650304703650054,
+          "auc": 0.48225054824561403,
+          "equal_block_log_loss_change_from_baseline": -0.006016089481459409,
+          "blocks_with_lower_loss": 33
+        },
+        "profile": {
+          "mean_unit_log_loss": 0.778811770524808,
+          "mean_unit_brier_score": 0.2860552369235463,
+          "auc": 0.4903828581871345,
+          "equal_block_log_loss_change_from_baseline": 0.0017089249241822434,
+          "blocks_with_lower_loss": 28
+        },
+        "joint": {
+          "mean_unit_log_loss": 0.7833629949637326,
+          "mean_unit_brier_score": 0.28818004235506206,
+          "auc": 0.484671966374269,
+          "equal_block_log_loss_change_from_baseline": 0.006410198349225717,
+          "blocks_with_lower_loss": 32
+        }
+      }
+    }
+  ],
+  "historical_input_hashes": {
+    "source_specification": "5dc724a8305340f5ccccb296e77887de9d99227158e384846b3707d5af80aa1a",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "b8408fe72f66d99e0949e27b4de5a75ccd783e4dc95b322c6648c9006a93789c"
+  }
+}

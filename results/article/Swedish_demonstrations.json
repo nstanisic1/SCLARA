@@ -1,0 +1,366 @@
+{
+  "source_hashes": {
+    "Seven-family posterior and chronology aggregates": "c9c6c7a3db4d4537d998b908e6b46c71ba8e5e7329a90e09245a40a99c85e89f",
+    "Shared-coverage fits": "5fbb12d4844b7456e9e89b30a458b99e104659ae022dc33dca58638d6ae4d699",
+    "Shared-coverage counts": "84bd71808e9b319792ccf46421f38c60cbcaab42ab0c0e264a3316393c4950fe",
+    "Regional fits": "3e8a464a08da5a81b44587facf6486fadc9fb0a9dec572f073d2e5bcf7f7b649",
+    "Migration-period pairing archive": "84ec647c23d99fdc3d679eb77e6e6497317224a16c22580f13d95ab64d7fa3f7"
+  },
+  "Mannaberg": {
+    "site": "Mannaberg",
+    "reported_site_key": "L1996:7017",
+    "point_role": "public_archaeological_site_representative",
+    "position": {
+      "latitude": 56.87619259710863,
+      "longitude": 12.556204128234675
+    },
+    "date_and_position_draws": 64,
+    "reference_scaled_score": 1.7024241680717418,
+    "features": [
+      {
+        "name": "postholes_building_traces",
+        "loading": 0.36681542150837515,
+        "mean_proximity": 0.9998630398830882,
+        "contribution": 0.41728729910657786
+      },
+      {
+        "name": "combustion_features",
+        "loading": -0.46879256004505376,
+        "mean_proximity": 0.9998630398830882,
+        "contribution": -0.14901175026324265
+      },
+      {
+        "name": "pits_occupation_deposits",
+        "loading": -0.1751812079978369,
+        "mean_proximity": 0.8979793485223782,
+        "contribution": -0.05699980817219408
+      },
+      {
+        "name": "heated_stone_accumulations",
+        "loading": -0.3298748781066135,
+        "mean_proximity": 0.12493726505563442,
+        "contribution": 0.9655521647153923
+      },
+      {
+        "name": "clearance_cultivation",
+        "loading": 0.6808243091123095,
+        "mean_proximity": 0.8844567755269964,
+        "contribution": 0.6159717881060244
+      },
+      {
+        "name": "burial_features",
+        "loading": -0.20144813034411882,
+        "mean_proximity": 0.8080121551073527,
+        "contribution": -0.10377083101315393
+      },
+      {
+        "name": "water_features",
+        "loading": 0.04550826574600031,
+        "mean_proximity": 0.6607830491435625,
+        "contribution": 0.013395305592338133
+      }
+    ],
+    "input_sha256": {
+      "archaeology_archive": "2ebd1fe5f6c7a0a8872ab1b2a6d2aedcb6a78845cba75ff71aa8776e344d942d",
+      "archaeological_database": "e1d54c089f8d68f2f79f55b7dd0a323dd6f333c0ad2028895b0d41fda31b4ff7",
+      "archaeological_adjudications": "493ea61a921e67d8e027c08fc17e521e5ab41b40878c1665717e71de2a6521fa",
+      "specification": "eb8961d860747a854c3873e7f0dab5b52d7f9f47b5eb8efae46d6bd2adca731d",
+      "archaeological_coordinate_inventory": "a0e01a40f279edb2e4835938eb2c71a4305cbdc7029fd3f9dd256f145c716ecf"
+    },
+    "historical_input_sha256": {
+      "archaeology_archive": "2ebd1fe5f6c7a0a8872ab1b2a6d2aedcb6a78845cba75ff71aa8776e344d942d",
+      "archaeological_database": "e1d54c089f8d68f2f79f55b7dd0a323dd6f333c0ad2028895b0d41fda31b4ff7",
+      "archaeological_adjudications": "493ea61a921e67d8e027c08fc17e521e5ab41b40878c1665717e71de2a6521fa",
+      "specification": "5dc724a8305340f5ccccb296e77887de9d99227158e384846b3707d5af80aa1a",
+      "archaeological_coordinate_inventory": "cd2edde2e74f14f11099bb9fa7ad323c76812a5b98598c6cdfeb01b5cd9d39a3"
+    }
+  },
+  "Temporal comparison": [
+    {
+      "model": "linear_0",
+      "all_units": {
+        "mean": 0.722449375951693,
+        "lower": 0.110417584593402,
+        "upper": 1.3070956540346
+      },
+      "shared_coverage": {
+        "mean": 0.6174351520342544,
+        "lower": -0.013848196872675467,
+        "upper": 1.2487185009411843
+      },
+      "reweighting_intervals": [
+        -0.6249347272917384,
+        0.570464355847262,
+        1.6934964191154396
+      ],
+      "reweighting_count": 399
+    },
+    {
+      "model": "linear_100000",
+      "all_units": {
+        "mean": 0.725367515903191,
+        "lower": 0.112978124716545,
+        "upper": 1.33817717089603
+      },
+      "shared_coverage": {
+        "mean": 0.6241471961236443,
+        "lower": -0.0043633593745462385,
+        "upper": 1.252657751621835
+      },
+      "reweighting_intervals": [
+        -0.5065325749650157,
+        0.6152175571054589,
+        1.5746545308666609
+      ],
+      "reweighting_count": 399
+    },
+    {
+      "model": "quadratic_0",
+      "all_units": {
+        "mean": 0.736888946057536,
+        "lower": 0.113029985418338,
+        "upper": 1.33132059127294
+      },
+      "shared_coverage": {
+        "mean": 0.6143089872855344,
+        "lower": -0.01671980558437003,
+        "upper": 1.2453377801554388
+      },
+      "reweighting_intervals": null,
+      "reweighting_count": 0
+    },
+    {
+      "model": "quadratic_100000",
+      "all_units": {
+        "mean": 0.703792241446003,
+        "lower": 0.110842054893398,
+        "upper": 1.29170012392984
+      },
+      "shared_coverage": {
+        "mean": 0.6094894659899037,
+        "lower": -0.023778140993138575,
+        "upper": 1.242757072972946
+      },
+      "reweighting_intervals": null,
+      "reweighting_count": 0
+    }
+  ],
+  "Regional comparison": [
+    {
+      "model": "linear_0",
+      "region": "SE11",
+      "estimate": {
+        "mean": -0.15834976059311445,
+        "lower": -1.6506598825755558,
+        "upper": 1.3339603613893272
+      },
+      "units": 38
+    },
+    {
+      "model": "linear_0",
+      "region": "SE12",
+      "estimate": {
+        "mean": 0.6323811734061867,
+        "lower": -0.13780653368431495,
+        "upper": 1.4025688804966885
+      },
+      "units": 232
+    },
+    {
+      "model": "linear_0",
+      "region": "SE21",
+      "estimate": {
+        "mean": -0.5882166871791739,
+        "lower": -1.4363503129929414,
+        "upper": 0.25991693863459375
+      },
+      "units": 171
+    },
+    {
+      "model": "linear_0",
+      "region": "SE22",
+      "estimate": {
+        "mean": -0.14589687205591373,
+        "lower": -1.3474982693397979,
+        "upper": 1.0557045252279704
+      },
+      "units": 159
+    },
+    {
+      "model": "linear_0",
+      "region": "SE23",
+      "estimate": {
+        "mean": 0.8060777597551891,
+        "lower": -0.057684063450744616,
+        "upper": 1.669839582961123
+      },
+      "units": 210
+    },
+    {
+      "model": "linear_0",
+      "region": "SE3",
+      "estimate": {
+        "mean": -0.05236106561472525,
+        "lower": -1.0509459849769673,
+        "upper": 0.9462238537475169
+      },
+      "units": 454
+    },
+    {
+      "model": "linear_100000",
+      "region": "SE11",
+      "estimate": {
+        "mean": -0.1876825162354248,
+        "lower": -1.6340925382831806,
+        "upper": 1.258727505812331
+      },
+      "units": 38
+    },
+    {
+      "model": "linear_100000",
+      "region": "SE12",
+      "estimate": {
+        "mean": 0.8155856086625103,
+        "lower": 0.04051974192736274,
+        "upper": 1.590651475397658
+      },
+      "units": 232
+    },
+    {
+      "model": "linear_100000",
+      "region": "SE21",
+      "estimate": {
+        "mean": -0.2516596097118992,
+        "lower": -1.1545602421835575,
+        "upper": 0.6512410227597589
+      },
+      "units": 171
+    },
+    {
+      "model": "linear_100000",
+      "region": "SE22",
+      "estimate": {
+        "mean": -0.19839874176327976,
+        "lower": -1.4718127613184602,
+        "upper": 1.0750152777919006
+      },
+      "units": 159
+    },
+    {
+      "model": "linear_100000",
+      "region": "SE23",
+      "estimate": {
+        "mean": 0.9775494402816111,
+        "lower": 0.14821404675208072,
+        "upper": 1.8068848338111414
+      },
+      "units": 210
+    },
+    {
+      "model": "linear_100000",
+      "region": "SE3",
+      "estimate": {
+        "mean": -0.15275864839339778,
+        "lower": -1.1358056050031564,
+        "upper": 0.8302883082163609
+      },
+      "units": 454
+    }
+  ],
+  "Shared-coverage counts": [
+    {
+      "lineage": "I1_L22",
+      "original_units": 236,
+      "shared_units": 211,
+      "shared_blocks": 46
+    },
+    {
+      "lineage": "I1_Z58",
+      "original_units": 206,
+      "shared_units": 154,
+      "shared_blocks": 33
+    },
+    {
+      "lineage": "I1_other",
+      "original_units": 95,
+      "shared_units": 81,
+      "shared_blocks": 18
+    },
+    {
+      "lineage": "R1a_Z284",
+      "original_units": 154,
+      "shared_units": 108,
+      "shared_blocks": 19
+    },
+    {
+      "lineage": "R1b_U106",
+      "original_units": 157,
+      "shared_units": 131,
+      "shared_blocks": 33
+    },
+    {
+      "lineage": "R1b_P312",
+      "original_units": 144,
+      "shared_units": 123,
+      "shared_blocks": 21
+    },
+    {
+      "lineage": "N",
+      "original_units": 125,
+      "shared_units": 89,
+      "shared_blocks": 20
+    },
+    {
+      "lineage": "Other",
+      "original_units": 218,
+      "shared_units": 189,
+      "shared_blocks": 40
+    }
+  ],
+  "Migration-period comparison": [
+    {
+      "grid": 0,
+      "pool": "fixed_original_pool",
+      "material_date_allocations": 64,
+      "strict_original_mode": 0.35071719370848997,
+      "allocation_median": 0.3492726688216099,
+      "allocation_range": [
+        0.2763374459507561,
+        0.39932994928595367
+      ]
+    },
+    {
+      "grid": 0,
+      "pool": "expanded_pool",
+      "material_date_allocations": 64,
+      "strict_original_mode": 0.35071719370848997,
+      "allocation_median": 0.021717856059131034,
+      "allocation_range": [
+        -0.12252789819843614,
+        0.21726935341601547
+      ]
+    },
+    {
+      "grid": 100000,
+      "pool": "fixed_original_pool",
+      "material_date_allocations": 64,
+      "strict_original_mode": 0.4135937657773647,
+      "allocation_median": 0.4136053123510747,
+      "allocation_range": [
+        0.34998756314885865,
+        0.45506472716200363
+      ]
+    },
+    {
+      "grid": 100000,
+      "pool": "expanded_pool",
+      "material_date_allocations": 64,
+      "strict_original_mode": 0.4135937657773647,
+      "allocation_median": 0.05930868902187179,
+      "allocation_range": [
+        -0.13745287960578356,
+        0.2735644206657004
+      ]
+    }
+  ]
+}

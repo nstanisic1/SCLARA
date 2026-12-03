@@ -1,0 +1,29 @@
+{
+  "version": "2026-11-30",
+  "scope": "Event-specific uncertainty annotations for the checksum-identified Swedish source decisions.",
+  "source_archive_sha256": "f89a5a69908f9c536564a670920f322e50b4d8cf633e80a2163006a8bbd1c43e",
+  "source_decision_member": "decisions/manual_decisions.json",
+  "source_decision_member_sha256": "5c8de683bfb733b53adbe449478c9bff319edc59e67de79395458de731debba2",
+  "decisions": [
+    {
+      "decision_id": "A001",
+      "event": "death",
+      "status": "source_date_discrepancy_unresolved"
+    },
+    {
+      "decision_id": "A029",
+      "event": "death",
+      "status": "source_date_discrepancy_unresolved"
+    },
+    {
+      "decision_id": "A106",
+      "event": "birth",
+      "status": "source_date_discrepancy_unresolved"
+    },
+    {
+      "decision_id": "A115",
+      "event": "birth",
+      "status": "source_date_discrepancy_unresolved"
+    }
+  ]
+}

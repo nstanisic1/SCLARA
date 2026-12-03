@@ -1,0 +1,6 @@
+axis_id	contrast	guard_p	holm_p	stored_rank	role
+Iron|absolute|gaussian|correlation|1|unrotated|1	N_vs_I1	0.00018393376518726292	1.0	1	Minimum guard p-value
+Iron|absolute|gaussian|correlation|2|unrotated|1	N_vs_I1	0.00018393376518726292	1.0	2	Minimum guard p-value
+Iron|absolute|gaussian|correlation|3|unrotated|1	N_vs_I1	0.00018393376518726292	1.0	3	Minimum guard p-value
+Medieval|relative|exponential|block_balanced|2|unrotated|2	R1a_Z284_vs_R1b_U106	0.005836900237068899	1.0	201	Nominated medieval comparison
+Medieval|relative|exponential|block_balanced|3|unrotated|2	R1a_Z284_vs_R1b_U106	0.005836900237068899	1.0	202	Nominated medieval comparison

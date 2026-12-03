@@ -1,0 +1,825 @@
+{
+  "inputs": {
+    "source_specification": "eb8961d860747a854c3873e7f0dab5b52d7f9f47b5eb8efae46d6bd2adca731d",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "5e85a1a353b5ebcd0bdfb1293a29f417bb231b4714f5864c2ac31a5aea1459ec",
+    "later_source_pool": "e5540be8bbda591d47836321f51efeabbf8fa8fd3e39b7f01284ec415f9e0e29"
+  },
+  "interpretation": "Site shares are proportions of weighted nearest-target exponential proximity across 64 archaeological location realizations under the two specified grid origins. These shares do not measure regression influence. The shared-cell and near-pole diagnostics have different criteria and retain complete paternal locality bundles.",
+  "geometry": [
+    {
+      "grid_offset_m": 0,
+      "units_spanning_more_than_100km": 76,
+      "units_spanning_more_than_200km": 51,
+      "units_with_a_locality_outside_a_shared_cell": 18,
+      "locality_rows_outside_shared_cell": 18,
+      "focal_near_both_poles": {
+        "R1b_U106": {
+          "units": 145,
+          "units_with_both_poles": 24,
+          "proxy_blocks_with_both_poles": 18
+        },
+        "R1a_Z284": {
+          "units": 142,
+          "units_with_both_poles": 28,
+          "proxy_blocks_with_both_poles": 10
+        }
+      }
+    },
+    {
+      "grid_offset_m": 100000,
+      "units_spanning_more_than_100km": 72,
+      "units_spanning_more_than_200km": 47,
+      "units_with_a_locality_outside_a_shared_cell": 13,
+      "locality_rows_outside_shared_cell": 14,
+      "focal_near_both_poles": {
+        "R1b_U106": {
+          "units": 152,
+          "units_with_both_poles": 24,
+          "proxy_blocks_with_both_poles": 18
+        },
+        "R1a_Z284": {
+          "units": 144,
+          "units_with_both_poles": 28,
+          "proxy_blocks_with_both_poles": 10
+        }
+      }
+    }
+  ],
+  "archaeological_support": [
+    {
+      "feature": "oven_unspecified",
+      "maximum_reconstruction_difference": 2.2315482794965646e-14,
+      "site_target_shares": [
+        {
+          "site": "L1939:3838",
+          "county": "Uppsala",
+          "proximity_share_0": 0.04677709471789639,
+          "proximity_share_100000": 0.04149598332652264
+        },
+        {
+          "site": "L1941:2293",
+          "county": "Uppsala",
+          "proximity_share_0": 0.03139692568601886,
+          "proximity_share_100000": 0.027852227946782993
+        },
+        {
+          "site": "L1941:6658",
+          "county": "Uppsala",
+          "proximity_share_0": 0.03156057713593145,
+          "proximity_share_100000": 0.02676385799577038
+        },
+        {
+          "site": "L1947:4179",
+          "county": "Jämtland",
+          "proximity_share_0": 0.07517102647209128,
+          "proximity_share_100000": 0.06655494556789522
+        },
+        {
+          "site": "L1958:9072",
+          "county": "Kalmar",
+          "proximity_share_0": 0.06939023163497095,
+          "proximity_share_100000": 0.06913592756014672
+        },
+        {
+          "site": "L1960:9539",
+          "county": "Västra Götaland",
+          "proximity_share_0": 0.16123342915010527,
+          "proximity_share_100000": 0.13745630145535573
+        },
+        {
+          "site": "L1979:1790",
+          "county": "Örebro",
+          "proximity_share_0": 0.002957383835285023,
+          "proximity_share_100000": 0.0026234966292629494
+        },
+        {
+          "site": "L1980:5500",
+          "county": "Örebro",
+          "proximity_share_0": 0.06364099663628177,
+          "proximity_share_100000": 0.05645595886680996
+        },
+        {
+          "site": "L1981:2873",
+          "county": "Örebro",
+          "proximity_share_0": 0.021407855854880815,
+          "proximity_share_100000": 0.018990919272950605
+        },
+        {
+          "site": "L1981:7138",
+          "county": "Örebro",
+          "proximity_share_0": 0.042808460051206074,
+          "proximity_share_100000": 0.03797540559609264
+        },
+        {
+          "site": "L1982:6947",
+          "county": "Södermanland",
+          "proximity_share_0": 0.023839704700287127,
+          "proximity_share_100000": 0.02114821355875831
+        },
+        {
+          "site": "L1982:8109",
+          "county": "Södermanland",
+          "proximity_share_0": 0.02836427341507805,
+          "proximity_share_100000": 0.02516196065188076
+        },
+        {
+          "site": "L1983:6895",
+          "county": "Södermanland",
+          "proximity_share_0": 0.02471486769224845,
+          "proximity_share_100000": 0.021895524616264893
+        },
+        {
+          "site": "L1986:8274",
+          "county": "Skåne",
+          "proximity_share_0": 0.012802017388546132,
+          "proximity_share_100000": 0.10655019539318232
+        },
+        {
+          "site": "L1988:4193",
+          "county": "Skåne",
+          "proximity_share_0": 0.06350921470353343,
+          "proximity_share_100000": 0.07931609273259226
+        },
+        {
+          "site": "L2002:6762",
+          "county": "Västmanland",
+          "proximity_share_0": 0.06742628761176785,
+          "proximity_share_100000": 0.05947251576803866
+        },
+        {
+          "site": "L2008:2848",
+          "county": "Östergötland",
+          "proximity_share_0": 0.05447721994624745,
+          "proximity_share_100000": 0.048326768137224994
+        },
+        {
+          "site": "L2010:586",
+          "county": "Östergötland",
+          "proximity_share_0": 0.08400508780303037,
+          "proximity_share_100000": 0.07452095398058065
+        },
+        {
+          "site": "L2011:4081",
+          "county": "Östergötland",
+          "proximity_share_0": 0.03823555154620929,
+          "proximity_share_100000": 0.03391877625172121
+        },
+        {
+          "site": "L2013:7158",
+          "county": "Stockholm",
+          "proximity_share_0": 0.05628179401838387,
+          "proximity_share_100000": 0.044383974692165894
+        }
+      ]
+    },
+    {
+      "feature": "well",
+      "maximum_reconstruction_difference": 2.4091839634365897e-14,
+      "site_target_shares": [
+        {
+          "site": "L1941:2293",
+          "county": "Uppsala",
+          "proximity_share_0": 0.24534369845268858,
+          "proximity_share_100000": 0.19331077757716533
+        },
+        {
+          "site": "L1981:7138",
+          "county": "Örebro",
+          "proximity_share_0": 0.22644168325997316,
+          "proximity_share_100000": 0.18568077512499864
+        },
+        {
+          "site": "L1988:4193",
+          "county": "Skåne",
+          "proximity_share_0": 0.11014539010141668,
+          "proximity_share_100000": 0.11081726874710134
+        },
+        {
+          "site": "L1988:5772",
+          "county": "Skåne",
+          "proximity_share_0": 0.04093007691240101,
+          "proximity_share_100000": 0.15583403535430776
+        },
+        {
+          "site": "L1988:802",
+          "county": "Skåne",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.04521069581853465
+        },
+        {
+          "site": "L2008:2699",
+          "county": "Östergötland",
+          "proximity_share_0": 0.1702051552833678,
+          "proximity_share_100000": 0.14030383605747443
+        },
+        {
+          "site": "L2010:586",
+          "county": "Östergötland",
+          "proximity_share_0": 0.11237355620635825,
+          "proximity_share_100000": 0.09202120858497456
+        },
+        {
+          "site": "L2011:1331",
+          "county": "Östergötland",
+          "proximity_share_0": 0.09456043978379447,
+          "proximity_share_100000": 0.07682140273544327
+        }
+      ]
+    },
+    {
+      "feature": "posthole",
+      "maximum_reconstruction_difference": 2.6756374893466273e-14,
+      "site_target_shares": [
+        {
+          "site": "L1935:6094",
+          "county": "Västernorrland",
+          "proximity_share_0": 0.053612092961878674,
+          "proximity_share_100000": 0.047486912296797
+        },
+        {
+          "site": "L1939:5329",
+          "county": "Uppsala",
+          "proximity_share_0": 0.01594450213402039,
+          "proximity_share_100000": 0.014318738859190704
+        },
+        {
+          "site": "L1940:2410",
+          "county": "Uppsala",
+          "proximity_share_0": 0.016643818456372455,
+          "proximity_share_100000": 0.014946750177171191
+        },
+        {
+          "site": "L1940:7692",
+          "county": "Uppsala",
+          "proximity_share_0": 0.004107652198889538,
+          "proximity_share_100000": 0.003688820050065074
+        },
+        {
+          "site": "L1941:2193",
+          "county": "Uppsala",
+          "proximity_share_0": 0.010396677266516373,
+          "proximity_share_100000": 0.009336591731196053
+        },
+        {
+          "site": "L1941:5991",
+          "county": "Uppsala",
+          "proximity_share_0": 0.0029949468998334166,
+          "proximity_share_100000": 0.0026895704986835078
+        },
+        {
+          "site": "L1941:8273",
+          "county": "Uppsala",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.0
+        },
+        {
+          "site": "L1942:5240",
+          "county": "Uppsala",
+          "proximity_share_0": 0.0014242089346245092,
+          "proximity_share_100000": 0.0012789910681690574
+        },
+        {
+          "site": "L1944:2334",
+          "county": "Uppsala",
+          "proximity_share_0": 0.0009080215864836384,
+          "proximity_share_100000": 0.0008154361839637381
+        },
+        {
+          "site": "L1952:3609",
+          "county": "Kronoberg",
+          "proximity_share_0": 0.016032979630339613,
+          "proximity_share_100000": 0.01439819484684471
+        },
+        {
+          "site": "L1952:3613",
+          "county": "Kronoberg",
+          "proximity_share_0": 0.025270365936929044,
+          "proximity_share_100000": 0.022693701420443003
+        },
+        {
+          "site": "L1953:1681",
+          "county": "Kronoberg",
+          "proximity_share_0": 0.027932569793350365,
+          "proximity_share_100000": 0.02508445664689143
+        },
+        {
+          "site": "L1960:2622",
+          "county": "Västra Götaland",
+          "proximity_share_0": 0.013992396640060998,
+          "proximity_share_100000": 0.012565677612207258
+        },
+        {
+          "site": "L1960:2912",
+          "county": "Västra Götaland",
+          "proximity_share_0": 0.016708489747754022,
+          "proximity_share_100000": 0.015004827332870114
+        },
+        {
+          "site": "L1960:4505",
+          "county": "Västra Götaland",
+          "proximity_share_0": 0.06774147319478376,
+          "proximity_share_100000": 0.06083428986743772
+        },
+        {
+          "site": "L1960:5181",
+          "county": "Västra Götaland",
+          "proximity_share_0": 0.051965897939676986,
+          "proximity_share_100000": 0.041048060140578504
+        },
+        {
+          "site": "L1970:141",
+          "county": "Jönköping",
+          "proximity_share_0": 0.021775510381964392,
+          "proximity_share_100000": 0.01955519489189122
+        },
+        {
+          "site": "L1970:164",
+          "county": "Jönköping",
+          "proximity_share_0": 0.028622633793426444,
+          "proximity_share_100000": 0.025704159045258287
+        },
+        {
+          "site": "L1975:4305",
+          "county": "Gotland",
+          "proximity_share_0": 0.002585396566150019,
+          "proximity_share_100000": 0.005889282679380209
+        },
+        {
+          "site": "L1978:1967",
+          "county": "Blekinge",
+          "proximity_share_0": 0.01975356764538534,
+          "proximity_share_100000": 0.017739417278394
+        },
+        {
+          "site": "L1978:9779",
+          "county": "Blekinge",
+          "proximity_share_0": 0.02600920836021292,
+          "proximity_share_100000": 0.02412019130687846
+        },
+        {
+          "site": "L1980:1781",
+          "county": "Örebro",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.0
+        },
+        {
+          "site": "L1980:4669",
+          "county": "Örebro",
+          "proximity_share_0": 0.022619786247885975,
+          "proximity_share_100000": 0.020313385116185165
+        },
+        {
+          "site": "L1980:5649",
+          "county": "Örebro",
+          "proximity_share_0": 0.001728745635956669,
+          "proximity_share_100000": 0.0015524760263547685
+        },
+        {
+          "site": "L1980:5655",
+          "county": "Örebro",
+          "proximity_share_0": 0.03221022318882426,
+          "proximity_share_100000": 0.028925943912224864
+        },
+        {
+          "site": "L1981:7138",
+          "county": "Örebro",
+          "proximity_share_0": 0.02010705501529842,
+          "proximity_share_100000": 0.01805686170514772
+        },
+        {
+          "site": "L1982:2775",
+          "county": "Södermanland",
+          "proximity_share_0": 0.008042155577889697,
+          "proximity_share_100000": 0.007222146205436308
+        },
+        {
+          "site": "L1983:1114",
+          "county": "Södermanland",
+          "proximity_share_0": 0.007092880736523365,
+          "proximity_share_100000": 0.006369663108449393
+        },
+        {
+          "site": "L1985:6371",
+          "county": "Södermanland",
+          "proximity_share_0": 0.010518996523524947,
+          "proximity_share_100000": 0.009446438842371695
+        },
+        {
+          "site": "L1985:8301",
+          "county": "Södermanland",
+          "proximity_share_0": 0.015303538513838836,
+          "proximity_share_100000": 0.0137431303755593
+        },
+        {
+          "site": "L1986:8996",
+          "county": "Skåne",
+          "proximity_share_0": 0.003563616387817783,
+          "proximity_share_100000": 0.007053699583019404
+        },
+        {
+          "site": "L1987:2955",
+          "county": "Skåne",
+          "proximity_share_0": 0.010956351608932652,
+          "proximity_share_100000": 0.009839199507085715
+        },
+        {
+          "site": "L1988:1300",
+          "county": "Skåne",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.0
+        },
+        {
+          "site": "L1988:1829",
+          "county": "Skåne",
+          "proximity_share_0": 0.0016167558673194124,
+          "proximity_share_100000": 0.0014519051688554553
+        },
+        {
+          "site": "L1988:3310",
+          "county": "Skåne",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.008155031753644862
+        },
+        {
+          "site": "L1988:4193",
+          "county": "Skåne",
+          "proximity_share_0": 0.0016791127070230705,
+          "proximity_share_100000": 0.011439694773793582
+        },
+        {
+          "site": "L1988:6825",
+          "county": "Skåne",
+          "proximity_share_0": 0.002283104896261364,
+          "proximity_share_100000": 0.025456922343521905
+        },
+        {
+          "site": "L1988:8552",
+          "county": "Skåne",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.0
+        },
+        {
+          "site": "L1988:9206",
+          "county": "Skåne",
+          "proximity_share_0": 0.018134414195259657,
+          "proximity_share_100000": 0.017129340212502925
+        },
+        {
+          "site": "L1989:5940",
+          "county": "Skåne",
+          "proximity_share_0": 0.0005725575780898402,
+          "proximity_share_100000": 0.013957595115686824
+        },
+        {
+          "site": "L1989:9104",
+          "county": "Skåne",
+          "proximity_share_0": 0.005574802940909452,
+          "proximity_share_100000": 0.005006374412407144
+        },
+        {
+          "site": "L1989:9332",
+          "county": "Skåne",
+          "proximity_share_0": 0.0016007012776136198,
+          "proximity_share_100000": 0.0014374875673802607
+        },
+        {
+          "site": "L1989:9465",
+          "county": "Skåne",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.01168581362059939
+        },
+        {
+          "site": "L1990:5301",
+          "county": "Skåne",
+          "proximity_share_0": 0.017828657371530613,
+          "proximity_share_100000": 0.019139933811161924
+        },
+        {
+          "site": "L1990:9225",
+          "county": "Skåne",
+          "proximity_share_0": 0.0015865096270736032,
+          "proximity_share_100000": 0.017378333237906482
+        },
+        {
+          "site": "L1990:9560",
+          "county": "Skåne",
+          "proximity_share_0": 0.0022620743919810424,
+          "proximity_share_100000": 0.02136443806183443
+        },
+        {
+          "site": "L1991:1988",
+          "county": "Skåne",
+          "proximity_share_0": 0.0016489938659223198,
+          "proximity_share_100000": 0.0014808560560928227
+        },
+        {
+          "site": "L1996:6189",
+          "county": "Halland",
+          "proximity_share_0": 0.011182583074490191,
+          "proximity_share_100000": 0.010042363535026022
+        },
+        {
+          "site": "L1996:6752",
+          "county": "Halland",
+          "proximity_share_0": 0.005950020919316529,
+          "proximity_share_100000": 0.005343333710535425
+        },
+        {
+          "site": "L1996:7234",
+          "county": "Halland",
+          "proximity_share_0": 0.000916366014007499,
+          "proximity_share_100000": 0.0008229297812952389
+        },
+        {
+          "site": "L1996:7307",
+          "county": "Halland",
+          "proximity_share_0": 0.004737127322531399,
+          "proximity_share_100000": 0.004254111448819579
+        },
+        {
+          "site": "L1997:4680",
+          "county": "Halland",
+          "proximity_share_0": 0.007669557084992446,
+          "proximity_share_100000": 0.0068875392999161724
+        },
+        {
+          "site": "L1998:7151",
+          "county": "Dalarna",
+          "proximity_share_0": 0.017892800188361608,
+          "proximity_share_100000": 0.016068380887865764
+        },
+        {
+          "site": "L1999:5729",
+          "county": "Dalarna",
+          "proximity_share_0": 0.02545474818593732,
+          "proximity_share_100000": 0.02255409335219055
+        },
+        {
+          "site": "L2000:1061",
+          "county": "Dalarna",
+          "proximity_share_0": 0.007296674349819658,
+          "proximity_share_100000": 0.006552677134565286
+        },
+        {
+          "site": "L2000:1062",
+          "county": "Dalarna",
+          "proximity_share_0": 0.020384092841871104,
+          "proximity_share_100000": 0.018322794457903406
+        },
+        {
+          "site": "L2001:1405",
+          "county": "Dalarna",
+          "proximity_share_0": 0.001584185005886127,
+          "proximity_share_100000": 0.0014226553587728306
+        },
+        {
+          "site": "L2002:241",
+          "county": "Västmanland",
+          "proximity_share_0": 0.017858589328688154,
+          "proximity_share_100000": 0.016037658300123908
+        },
+        {
+          "site": "L2002:6567",
+          "county": "Västmanland",
+          "proximity_share_0": 0.004123147992976262,
+          "proximity_share_100000": 0.003702735832889686
+        },
+        {
+          "site": "L2002:8582",
+          "county": "Västmanland",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.0
+        },
+        {
+          "site": "L2008:2108",
+          "county": "Östergötland",
+          "proximity_share_0": 0.0016007262123924905,
+          "proximity_share_100000": 0.0014375099597123736
+        },
+        {
+          "site": "L2008:2699",
+          "county": "Östergötland",
+          "proximity_share_0": 0.009611670800710603,
+          "proximity_share_100000": 0.008631627569118776
+        },
+        {
+          "site": "L2008:6866",
+          "county": "Östergötland",
+          "proximity_share_0": 0.0206077657593015,
+          "proximity_share_100000": 0.01850651803979574
+        },
+        {
+          "site": "L2009:9282",
+          "county": "Östergötland",
+          "proximity_share_0": 0.002409956384524838,
+          "proximity_share_100000": 0.002164227885072853
+        },
+        {
+          "site": "L2010:586",
+          "county": "Östergötland",
+          "proximity_share_0": 0.008802912931863412,
+          "proximity_share_100000": 0.007905333789168774
+        },
+        {
+          "site": "L2010:7100",
+          "county": "Östergötland",
+          "proximity_share_0": 0.01860618745482401,
+          "proximity_share_100000": 0.016709028421924038
+        },
+        {
+          "site": "L2010:9979",
+          "county": "Östergötland",
+          "proximity_share_0": 0.016084667015655932,
+          "proximity_share_100000": 0.01444461198589602
+        },
+        {
+          "site": "L2011:3108",
+          "county": "Östergötland",
+          "proximity_share_0": 0.006971887973242767,
+          "proximity_share_100000": 0.006261007236556708
+        },
+        {
+          "site": "L2011:5648",
+          "county": "Östergötland",
+          "proximity_share_0": 0.0006893114200406828,
+          "proximity_share_100000": 0.0006190265543105875
+        },
+        {
+          "site": "L2013:2514",
+          "county": "Stockholm",
+          "proximity_share_0": 0.0021497223290384906,
+          "proximity_share_100000": 0.0019305283031444461
+        },
+        {
+          "site": "L2013:7213",
+          "county": "Stockholm",
+          "proximity_share_0": 0.0011549579015986517,
+          "proximity_share_100000": 0.0010371939147014334
+        },
+        {
+          "site": "L2013:793",
+          "county": "Stockholm",
+          "proximity_share_0": 0.005311979726049819,
+          "proximity_share_100000": 0.00036274904792830357
+        },
+        {
+          "site": "L2014:8301",
+          "county": "Stockholm",
+          "proximity_share_0": 0.03217590389483408,
+          "proximity_share_100000": 0.028895123946549757
+        },
+        {
+          "site": "L2015:496",
+          "county": "Stockholm",
+          "proximity_share_0": 0.0030321215376922705,
+          "proximity_share_100000": 0.002722954666292616
+        },
+        {
+          "site": "L2015:516",
+          "county": "Stockholm",
+          "proximity_share_0": 0.004925552674957515,
+          "proximity_share_100000": 0.004423324221546039
+        },
+        {
+          "site": "L2017:5859",
+          "county": "Stockholm",
+          "proximity_share_0": 0.001461637440377638,
+          "proximity_share_100000": 0.0013126032183173688
+        },
+        {
+          "site": "L2017:6750",
+          "county": "Stockholm",
+          "proximity_share_0": 0.001588421822493402,
+          "proximity_share_100000": 0.0014264601731272665
+        },
+        {
+          "site": "L2017:9309",
+          "county": "Stockholm",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.0
+        },
+        {
+          "site": "L2019:1162",
+          "county": "Örebro",
+          "proximity_share_0": 0.00347605359029347,
+          "proximity_share_100000": 0.0031216216851177613
+        },
+        {
+          "site": "L2019:2127",
+          "county": "Södermanland",
+          "proximity_share_0": 0.016901964013393993,
+          "proximity_share_100000": 0.015178574212038045
+        },
+        {
+          "site": "L2019:3159",
+          "county": "Stockholm",
+          "proximity_share_0": 0.009794475801759912,
+          "proximity_share_100000": 0.008795793063292104
+        },
+        {
+          "site": "L2019:5017",
+          "county": "Västra Götaland",
+          "proximity_share_0": 0.032224370717149856,
+          "proximity_share_100000": 0.0289386489036943
+        },
+        {
+          "site": "L2019:6458",
+          "county": "Örebro",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.0
+        },
+        {
+          "site": "L2020:1752",
+          "county": "Östergötland",
+          "proximity_share_0": 0.009546136573690125,
+          "proximity_share_100000": 0.008572775466045393
+        },
+        {
+          "site": "L2020:3953",
+          "county": "Örebro",
+          "proximity_share_0": 0.0,
+          "proximity_share_100000": 0.0
+        },
+        {
+          "site": "L2021:267",
+          "county": "Uppsala",
+          "proximity_share_0": 0.021995294184682716,
+          "proximity_share_100000": 0.018623636399962826
+        },
+        {
+          "site": "L2021:361",
+          "county": "Skåne",
+          "proximity_share_0": 0.009145934098109003,
+          "proximity_share_100000": 0.00821337918697181
+        },
+        {
+          "site": "L2022:5955",
+          "county": "Dalarna",
+          "proximity_share_0": 0.015169281581994178,
+          "proximity_share_100000": 0.013622562801171507
+        },
+        {
+          "site": "L2022:8919",
+          "county": "Södermanland",
+          "proximity_share_0": 0.008157769626320963,
+          "proximity_share_100000": 0.007325971797105861
+        }
+      ]
+    },
+    {
+      "feature": "tar_kiln",
+      "maximum_reconstruction_difference": 2.4868995751603507e-14,
+      "site_target_shares": [
+        {
+          "site": "L1940:2149",
+          "county": "Uppsala",
+          "proximity_share_0": 0.1350013926284918,
+          "proximity_share_100000": 0.12969326155507133
+        },
+        {
+          "site": "L1940:2245",
+          "county": "Uppsala",
+          "proximity_share_0": 0.2241769185596835,
+          "proximity_share_100000": 0.22314899108977757
+        },
+        {
+          "site": "L1982:8199",
+          "county": "Södermanland",
+          "proximity_share_0": 0.30594346712982556,
+          "proximity_share_100000": 0.30677826799618985
+        },
+        {
+          "site": "L1993:6493",
+          "county": "Norrbotten",
+          "proximity_share_0": 0.022524490267951364,
+          "proximity_share_100000": 0.02689710440390759
+        },
+        {
+          "site": "L1998:6741",
+          "county": "Dalarna",
+          "proximity_share_0": 0.11322418758855915,
+          "proximity_share_100000": 0.11377693665233203
+        },
+        {
+          "site": "L1999:8752",
+          "county": "Dalarna",
+          "proximity_share_0": 0.19912954382548867,
+          "proximity_share_100000": 0.19970543830272183
+        }
+      ]
+    }
+  ],
+  "historical_inputs": {
+    "source_specification": "5dc724a8305340f5ccccb296e77887de9d99227158e384846b3707d5af80aa1a",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "b8408fe72f66d99e0949e27b4de5a75ccd783e4dc95b322c6648c9006a93789c",
+    "later_source_pool": "e5540be8bbda591d47836321f51efeabbf8fa8fd3e39b7f01284ec415f9e0e29"
+  }
+}

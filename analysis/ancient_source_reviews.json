@@ -1,0 +1,294 @@
+{
+  "schema": "sclara-ancient-source-reviews-1",
+  "scope": "Source-supported representatives and individual calendar assignments. Original published assertions remain preserved. Site representatives are not individual graves, birthplaces or places of residence.",
+  "coordinates": [
+    {
+      "individual_id": "enb508",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 3647
+      },
+      "expected_latitude": 59.37,
+      "expected_longitude": 15.22,
+      "variant": {
+        "latitude_decimal": 59.86775322711057,
+        "longitude_decimal": 17.711501525573276,
+        "latitude_dms": "59°52'03.9\"N",
+        "longitude_dms": "17°42'41.4\"E",
+        "geographical_meaning": "Representative point of Enbacken cemetery, Uppsala 89:1 / L1941:2305, adopted from the Heritage Board register after checking the original archaeological account; not an individual grave position, birthplace or lifetime residence.",
+        "reliability": "The register reports manual plotting, poor measurement quality and 10 m positional uncertainty for the cemetery. This is not the total uncertainty of the ancient individual's findspot. The original compilation coordinate is preserved separately as a conflicting source assertion.",
+        "source_locator": "S01_tables.xlsx / S5.1. Clustered Ancient Samples / row 3647; geographic source: Uppsala 89:1 / L1941:2305",
+        "source_uri": "https://app.raa.se/open/fornsok/lamning/publicerad/print?id=31dae270-a0fb-42cb-b654-c863aa69c778",
+        "reported_uncertainty_m": 10,
+        "site_name": "Enbacken, Årsta (Uppsala 89:1)"
+      }
+    },
+    {
+      "individual_id": "ros3",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 1791
+      },
+      "expected_latitude": 60.26,
+      "expected_longitude": 16.41,
+      "variant": {
+        "latitude_decimal": 58.22950998446311,
+        "longitude_decimal": 13.60575521522682,
+        "latitude_dms": "58°13'46.2\"N",
+        "longitude_dms": "13°36'20.7\"E",
+        "geographical_meaning": "Representative point of Rössberga, Valtorp 2:1 / L1961:9655, adopted from the Heritage Board register after checking published individual-to-site identification; not an individual grave position, birthplace or lifetime residence.",
+        "reliability": "The register reports manual plotting, poor measurement quality and 10 m positional uncertainty for the archaeological site. This is not the total uncertainty of the individual's findspot. The original compilation coordinate is preserved separately as a conflicting source assertion.",
+        "source_locator": "S01_tables.xlsx / S5.1. Clustered Ancient Samples / row 1791; geographic source: Valtorp 2:1 / L1961:9655",
+        "source_uri": "https://app.raa.se/open/fornsok/lamning/publicerad/print?id=c19c47d1-f5d2-4324-b8e6-1c5a9c59c5b1",
+        "reported_uncertainty_m": 10,
+        "site_name": "Rössberga (Valtorp 2:1 / L1961:9655)"
+      }
+    },
+    {
+      "individual_id": "ros005",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 1792
+      },
+      "expected_latitude": 60.26,
+      "expected_longitude": 16.41,
+      "variant": {
+        "latitude_decimal": 58.22950998446311,
+        "longitude_decimal": 13.60575521522682,
+        "latitude_dms": "58°13'46.2\"N",
+        "longitude_dms": "13°36'20.7\"E",
+        "geographical_meaning": "Representative point of Rössberga, Valtorp 2:1 / L1961:9655, adopted from the Heritage Board register after checking published individual-to-site identification; not an individual grave position, birthplace or lifetime residence.",
+        "reliability": "The register reports manual plotting, poor measurement quality and 10 m positional uncertainty for the archaeological site. This is not the total uncertainty of the individual's findspot. The original compilation coordinate is preserved separately as a conflicting source assertion.",
+        "source_locator": "S01_tables.xlsx / S5.1. Clustered Ancient Samples / row 1792; geographic source: Valtorp 2:1 / L1961:9655",
+        "source_uri": "https://app.raa.se/open/fornsok/lamning/publicerad/print?id=c19c47d1-f5d2-4324-b8e6-1c5a9c59c5b1",
+        "reported_uncertainty_m": 10,
+        "site_name": "Rössberga (Valtorp 2:1 / L1961:9655)"
+      }
+    },
+    {
+      "individual_id": "Ajv58",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 3878
+      },
+      "expected_latitude": 57.5,
+      "expected_longitude": 18.55,
+      "variant": {
+        "latitude_decimal": 57.292999628212755,
+        "longitude_decimal": 18.13800723112568,
+        "latitude_dms": "57°17'34.8\"N",
+        "longitude_dms": "18°08'16.8\"E",
+        "geographical_meaning": "Representative point of Ajvide, Eksta 171:1 / L1977:1025, adopted from the Heritage Board register after checking published individual-to-site identification; not an individual grave position, birthplace or lifetime residence.",
+        "reliability": "The register reports manual plotting, poor measurement quality and 10 m positional uncertainty for the archaeological site. This is not the total uncertainty of the individual's findspot. The original compilation coordinate is preserved separately as a conflicting source assertion. The register retains geometry plotted in 1976 and notes that insufficient report mapping prevented its update in 2009.",
+        "source_locator": "S01_tables.xlsx / S5.1. Clustered Ancient Samples / row 3878; geographic source: Eksta 171:1 / L1977:1025",
+        "source_uri": "https://app.raa.se/open/fornsok/lamning/publicerad/print?id=bc7a9c4a-c3bd-4111-8379-96e70abb7483",
+        "reported_uncertainty_m": 10,
+        "site_name": "Ajvide (Eksta 171:1 / L1977:1025)"
+      }
+    },
+    {
+      "individual_id": "Ajv70",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 3879
+      },
+      "expected_latitude": 57.5,
+      "expected_longitude": 18.55,
+      "variant": {
+        "latitude_decimal": 57.292999628212755,
+        "longitude_decimal": 18.13800723112568,
+        "latitude_dms": "57°17'34.8\"N",
+        "longitude_dms": "18°08'16.8\"E",
+        "geographical_meaning": "Representative point of Ajvide, Eksta 171:1 / L1977:1025, adopted from the Heritage Board register after checking published individual-to-site identification; not an individual grave position, birthplace or lifetime residence.",
+        "reliability": "The register reports manual plotting, poor measurement quality and 10 m positional uncertainty for the archaeological site. This is not the total uncertainty of the individual's findspot. The original compilation coordinate is preserved separately as a conflicting source assertion. The register retains geometry plotted in 1976 and notes that insufficient report mapping prevented its update in 2009.",
+        "source_locator": "S01_tables.xlsx / S5.1. Clustered Ancient Samples / row 3879; geographic source: Eksta 171:1 / L1977:1025",
+        "source_uri": "https://app.raa.se/open/fornsok/lamning/publicerad/print?id=bc7a9c4a-c3bd-4111-8379-96e70abb7483",
+        "reported_uncertainty_m": 10,
+        "site_name": "Ajvide (Eksta 171:1 / L1977:1025)"
+      }
+    },
+    {
+      "individual_id": "sf12",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 1192
+      },
+      "expected_latitude": 57.47,
+      "expected_longitude": 18.49,
+      "variant": {
+        "latitude_decimal": 57.29003085690365,
+        "longitude_decimal": 17.975130784446584,
+        "latitude_dms": "57°17'24.1\"N",
+        "longitude_dms": "17°58'30.5\"E",
+        "geographical_meaning": "Representative point of Stora Förvar cave, Eksta 138:1 / L1977:905, adopted from the Heritage Board register after checking the original archaeological account; not a separate individual findspot, birthplace or lifetime residence.",
+        "reliability": "The register reports manual plotting, poor measurement quality and 10 m positional uncertainty for the cave site. This is not the total uncertainty of the individual's findspot. Excavation sections and layers remain distinct from this site representative point. The original compilation coordinate is preserved separately as a conflicting source assertion.",
+        "source_locator": "S01_tables.xlsx / S5.1. Clustered Ancient Samples / row 1192; geographic source: Eksta 138:1 / L1977:905",
+        "source_uri": "https://app.raa.se/open/fornsok/lamning/publicerad/print?id=db6e1842-afe4-483a-a6be-23a011f044ca",
+        "reported_uncertainty_m": 10,
+        "site_name": "Stora Förvar (Eksta 138:1 / L1977:905)"
+      }
+    },
+    {
+      "individual_id": "sf9",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 1193
+      },
+      "expected_latitude": 57.47,
+      "expected_longitude": 18.49,
+      "variant": {
+        "latitude_decimal": 57.29003085690365,
+        "longitude_decimal": 17.975130784446584,
+        "latitude_dms": "57°17'24.1\"N",
+        "longitude_dms": "17°58'30.5\"E",
+        "geographical_meaning": "Representative point of Stora Förvar cave, Eksta 138:1 / L1977:905, adopted from the Heritage Board register after checking the original archaeological account; not a separate individual findspot, birthplace or lifetime residence.",
+        "reliability": "The register reports manual plotting, poor measurement quality and 10 m positional uncertainty for the cave site. This is not the total uncertainty of the individual's findspot. Excavation sections and layers remain distinct from this site representative point. The original compilation coordinate is preserved separately as a conflicting source assertion.",
+        "source_locator": "S01_tables.xlsx / S5.1. Clustered Ancient Samples / row 1193; geographic source: Eksta 138:1 / L1977:905",
+        "source_uri": "https://app.raa.se/open/fornsok/lamning/publicerad/print?id=db6e1842-afe4-483a-a6be-23a011f044ca",
+        "reported_uncertainty_m": 10,
+        "site_name": "Stora Förvar (Eksta 138:1 / L1977:905)"
+      }
+    },
+    {
+      "individual_id": "sbj001",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 1191
+      },
+      "expected_latitude": 57.29,
+      "expected_longitude": 17.97,
+      "variant": {
+        "latitude_decimal": "57.81319592803901",
+        "longitude_decimal": "18.535322573500434",
+        "latitude_dms": "57°48'47.5\"N",
+        "longitude_dms": "18°32'07.2\"E",
+        "geographical_meaning": "Registered representative point of the removed Stora Bjers burial, Stenkyrka 30:2; not an established birthplace or residence.",
+        "reliability": "The Stora Bjers site identification follows the parish, crouched burial and 1954 excavation description. The original compilation coordinate, 57.29 N, 17.97 E, remains a separate source assertion. Registry uncertainty and registration quality apply; transformation precision does not measure archaeological accuracy.",
+        "source_locator": "KMR snapshot 3 November 2026: L1976:6231 / Stenkyrka 30:2 / geometry L1976:6231-1; Günther et al. (2018), S1 Archaeological background, S1.3.4, p. 10.",
+        "source_uri": "https://pub.raa.se/visa/objekt/lamning/090ffd48-67f4-4a52-9c32-bf1214e504d4",
+        "reported_uncertainty_m": "25"
+      }
+    }
+  ],
+  "dates": [
+    {
+      "individual_id": "ajv54",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 1783
+      },
+      "expected_calendar_bounds": [
+        -3330.0,
+        -2930.0
+      ],
+      "variant": {
+        "name": "Malmstrom_2019_original_Table_S1",
+        "calendar_bounds": [
+          -2900,
+          -2680
+        ],
+        "radiocarbon_age_BP": 4280,
+        "radiocarbon_sd_BP": 30,
+        "laboratory_id": "Beta-423308",
+        "confidence_as_stated_in_dating_text": "95.4%",
+        "calibration": "Published IntCal13 / OxCal 4.2.4 calibration, rounded to the nearest ten years; not recalibrated in this study.",
+        "marine_reservoir_adjustment": "Published mean offset 70 ± 40 years",
+        "source_doi": "10.1098/rspb.2019.1528",
+        "supplement_doi": "10.6084/m9.figshare.9918416.v2",
+        "qualification": "The original individual-level publication conflicts with the later compilation. Both assertions are retained. The adjudicated observation uses the date located in the original source and records the conflict.",
+        "date_basis": "direct",
+        "source_row": {
+          "source_id": "10.6084/m9.figshare.9918416.v2",
+          "sheet": "Table S1",
+          "row_label": "ajv54"
+        },
+        "source_midpoint": null,
+        "confidence_level": 0.954,
+        "period_membership_eligible": true
+      }
+    },
+    {
+      "individual_id": "ros3",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 1791
+      },
+      "expected_calendar_bounds": [
+        -3090.0,
+        -2920.0
+      ],
+      "variant": {
+        "name": "Malmstrom_2019_original_Table_S1",
+        "calendar_bounds": [
+          -3330,
+          -2930
+        ],
+        "radiocarbon_age_BP": 4440,
+        "radiocarbon_sd_BP": 30,
+        "laboratory_id": "Beta-423311",
+        "confidence_as_stated_in_dating_text": "95.4%",
+        "calibration": "Published IntCal13 / OxCal 4.2.4 calibration, rounded to the nearest ten years; not recalibrated in this study.",
+        "marine_reservoir_adjustment": null,
+        "source_doi": "10.1098/rspb.2019.1528",
+        "supplement_doi": "10.6084/m9.figshare.9918416.v2",
+        "qualification": "The original individual-level publication conflicts with the later compilation. Both assertions are retained. The adjudicated observation uses the date located in the original source and records the conflict.",
+        "date_basis": "direct",
+        "source_row": {
+          "source_id": "10.6084/m9.figshare.9918416.v2",
+          "sheet": "Table S1",
+          "row_label": "ros003"
+        },
+        "source_midpoint": null,
+        "confidence_level": 0.954,
+        "period_membership_eligible": true
+      }
+    },
+    {
+      "individual_id": "ros005",
+      "expected_source_row": {
+        "source_id": "S01_tables.xlsx",
+        "sheet": "S5.1. Clustered Ancient Samples",
+        "row": 1792
+      },
+      "expected_calendar_bounds": [
+        -2900.0,
+        -2680.0
+      ],
+      "variant": {
+        "name": "Malmstrom_2019_original_Table_S1",
+        "calendar_bounds": [
+          -3090,
+          -2920
+        ],
+        "radiocarbon_age_BP": 4390,
+        "radiocarbon_sd_BP": 30,
+        "laboratory_id": "Beta-423313",
+        "confidence_as_stated_in_dating_text": "95.4%",
+        "calibration": "Published IntCal13 / OxCal 4.2.4 calibration, rounded to the nearest ten years; not recalibrated in this study.",
+        "marine_reservoir_adjustment": null,
+        "source_doi": "10.1098/rspb.2019.1528",
+        "supplement_doi": "10.6084/m9.figshare.9918416.v2",
+        "qualification": "The original individual-level publication conflicts with the later compilation. Both assertions are retained. The adjudicated observation uses the date located in the original source and records the conflict.",
+        "date_basis": "direct",
+        "source_row": {
+          "source_id": "10.6084/m9.figshare.9918416.v2",
+          "sheet": "Table S1",
+          "row_label": "ros005"
+        },
+        "source_midpoint": null,
+        "confidence_level": 0.954,
+        "period_membership_eligible": true
+      }
+    }
+  ]
+}

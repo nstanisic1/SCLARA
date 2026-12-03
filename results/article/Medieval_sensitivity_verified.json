@@ -1,0 +1,600 @@
+{
+  "inputs": {
+    "source_specification": "eb8961d860747a854c3873e7f0dab5b52d7f9f47b5eb8efae46d6bd2adca731d",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "5e85a1a353b5ebcd0bdfb1293a29f417bb231b4714f5864c2ac31a5aea1459ec",
+    "later_source_pool": "e5540be8bbda591d47836321f51efeabbf8fa8fd3e39b7f01284ec415f9e0e29"
+  },
+  "baseline_maximum_tar_difference": 2.4868995751603507e-14,
+  "specification_sha256": "92555a874c1879dd243bbaf76268808ce0deb07e0481bbdccc48f8aaebc0dbc1",
+  "grids": [
+    {
+      "offset_m": 0,
+      "baseline_maximum_fit_error": 0.0,
+      "baseline": {
+        "shared_cells": 13,
+        "focal_support": {
+          "R1b_U106": {
+            "units": 145,
+            "units_with_both_poles": 24,
+            "proxy_blocks_with_both_poles": 18,
+            "blocks": 36,
+            "units_in_shared_cells": 145,
+            "blocks_in_shared_cells": 36
+          },
+          "R1a_Z284": {
+            "units": 142,
+            "units_with_both_poles": 28,
+            "proxy_blocks_with_both_poles": 10,
+            "blocks": 21,
+            "units_in_shared_cells": 142,
+            "blocks_in_shared_cells": 21
+          }
+        },
+        "score_overlap": [
+          [
+            -0.5477442452052125,
+            0.4191492335056709
+          ],
+          [
+            -0.5477809224686585,
+            0.5780140580746727
+          ]
+        ],
+        "locality_cells": 20,
+        "fitted_units": 1182,
+        "fits": {
+          "direct": {
+            "contrasts": {
+              "direct": {
+                "mode": 0.6872120071012873,
+                "standard_error": 0.23537983745616467,
+                "approximate_interval_95": [
+                  0.22587600300031252,
+                  1.1485480112022621
+                ]
+              }
+            },
+            "maximum_absolute_gradient": 7.32997678443148e-07,
+            "minimum_curvature": 0.05557196091830642
+          },
+          "profile": {
+            "contrasts": {
+              "consensus": {
+                "mode": 0.744135683656332,
+                "standard_error": 0.2250438918668062,
+                "approximate_interval_95": [
+                  0.30305776065666545,
+                  1.1852136066559984
+                ]
+              }
+            },
+            "maximum_absolute_gradient": 4.951167731359618e-07,
+            "minimum_curvature": 0.05620204134134395
+          }
+        }
+      },
+      "tar_site_omissions": [
+        {
+          "omitted_tar_sites": [
+            "L1982:8199"
+          ],
+          "archaeological_support": {
+            "sites": 5,
+            "position_groups": 5,
+            "source_groups": 6
+          },
+          "maximum_projection_error": 1.9012569296705806e-15,
+          "shared_cells": 13,
+          "focal_support": {
+            "R1b_U106": {
+              "units": 145,
+              "units_with_both_poles": 14,
+              "proxy_blocks_with_both_poles": 13,
+              "blocks": 36,
+              "units_in_shared_cells": 145,
+              "blocks_in_shared_cells": 36
+            },
+            "R1a_Z284": {
+              "units": 142,
+              "units_with_both_poles": 22,
+              "proxy_blocks_with_both_poles": 8,
+              "blocks": 21,
+              "units_in_shared_cells": 142,
+              "blocks_in_shared_cells": 21
+            }
+          },
+          "score_overlap": [
+            [
+              -0.5498826231588159,
+              0.4118276486145928
+            ],
+            [
+              -0.5624059004879723,
+              0.6054883288770425
+            ]
+          ],
+          "locality_cells": 20,
+          "fitted_units": 1182,
+          "fits": {
+            "direct": {
+              "contrasts": {
+                "direct": {
+                  "mode": 0.7420957122965282,
+                  "standard_error": 0.24384663705160142,
+                  "approximate_interval_95": [
+                    0.26416508592417903,
+                    1.2200263386688772
+                  ]
+                }
+              },
+              "maximum_absolute_gradient": 9.091235589897551e-07,
+              "minimum_curvature": 0.05532038009756837
+            },
+            "profile": {
+              "contrasts": {
+                "consensus": {
+                  "mode": 0.746422669068165,
+                  "standard_error": 0.2258185115736545,
+                  "approximate_interval_95": [
+                    0.3038265193413608,
+                    1.1890188187949693
+                  ]
+                }
+              },
+              "maximum_absolute_gradient": 4.6548925225486926e-07,
+              "minimum_curvature": 0.056312993837734776
+            }
+          }
+        },
+        {
+          "omitted_tar_sites": [
+            "L1940:2245"
+          ],
+          "archaeological_support": {
+            "sites": 5,
+            "position_groups": 5,
+            "source_groups": 6
+          },
+          "maximum_projection_error": 1.7763568394002505e-15,
+          "shared_cells": 13,
+          "focal_support": {
+            "R1b_U106": {
+              "units": 145,
+              "units_with_both_poles": 23,
+              "proxy_blocks_with_both_poles": 17,
+              "blocks": 36,
+              "units_in_shared_cells": 145,
+              "blocks_in_shared_cells": 36
+            },
+            "R1a_Z284": {
+              "units": 142,
+              "units_with_both_poles": 27,
+              "proxy_blocks_with_both_poles": 10,
+              "blocks": 21,
+              "units_in_shared_cells": 142,
+              "blocks_in_shared_cells": 21
+            }
+          },
+          "score_overlap": [
+            [
+              -0.5552463452281823,
+              0.4181763953399551
+            ],
+            [
+              -0.5508435713990255,
+              0.5722913938402258
+            ]
+          ],
+          "locality_cells": 20,
+          "fitted_units": 1182,
+          "fits": {
+            "direct": {
+              "contrasts": {
+                "direct": {
+                  "mode": 0.7014973876435984,
+                  "standard_error": 0.23642933300495259,
+                  "approximate_interval_95": [
+                    0.23810441006506416,
+                    1.1648903652221325
+                  ]
+                }
+              },
+              "maximum_absolute_gradient": 5.452966451713337e-07,
+              "minimum_curvature": 0.05565077255088104
+            },
+            "profile": {
+              "contrasts": {
+                "consensus": {
+                  "mode": 0.740063763803136,
+                  "standard_error": 0.22391167878885684,
+                  "approximate_interval_95": [
+                    0.3012049376590754,
+                    1.1789225899471965
+                  ]
+                }
+              },
+              "maximum_absolute_gradient": 1.0471574645176673e-06,
+              "minimum_curvature": 0.05618807891444462
+            }
+          }
+        },
+        {
+          "omitted_tar_sites": [
+            "L1982:8199",
+            "L1940:2245"
+          ],
+          "archaeological_support": {
+            "sites": 4,
+            "position_groups": 4,
+            "source_groups": 5
+          },
+          "status": "Below the specified archaeological support threshold"
+        }
+      ],
+      "finer_100km": {
+        "shared_cells": 23,
+        "focal_support": {
+          "R1b_U106": {
+            "units": 145,
+            "units_with_both_poles": 24,
+            "proxy_blocks_with_both_poles": 18,
+            "blocks": 36,
+            "units_in_shared_cells": 130,
+            "blocks_in_shared_cells": 35
+          },
+          "R1a_Z284": {
+            "units": 142,
+            "units_with_both_poles": 28,
+            "proxy_blocks_with_both_poles": 10,
+            "blocks": 21,
+            "units_in_shared_cells": 107,
+            "blocks_in_shared_cells": 20
+          }
+        },
+        "score_overlap": [
+          [
+            -0.3544244516455189,
+            0.35004956533001097
+          ],
+          [
+            -0.3477493561250549,
+            0.3720481411540903
+          ]
+        ],
+        "locality_cells": 50,
+        "fitted_units": 1182,
+        "fits": {
+          "direct": {
+            "contrasts": {
+              "direct": {
+                "mode": 0.7124186751973813,
+                "standard_error": 0.27121589868685725,
+                "approximate_interval_95": [
+                  0.18084528173647696,
+                  1.2439920686582857
+                ]
+              }
+            },
+            "maximum_absolute_gradient": 8.97535737953703e-07,
+            "minimum_curvature": 0.06381992869870404
+          },
+          "profile": {
+            "contrasts": {
+              "consensus": {
+                "mode": 0.7525912961444797,
+                "standard_error": 0.2902845766357592,
+                "approximate_interval_95": [
+                  0.18364398067093446,
+                  1.321538611618025
+                ]
+              }
+            },
+            "maximum_absolute_gradient": 9.465762528249044e-07,
+            "minimum_curvature": 0.06397722738329624
+          }
+        }
+      }
+    },
+    {
+      "offset_m": 100000,
+      "baseline_maximum_fit_error": 0.0,
+      "baseline": {
+        "shared_cells": 11,
+        "focal_support": {
+          "R1b_U106": {
+            "units": 152,
+            "units_with_both_poles": 24,
+            "proxy_blocks_with_both_poles": 18,
+            "blocks": 37,
+            "units_in_shared_cells": 152,
+            "blocks_in_shared_cells": 37
+          },
+          "R1a_Z284": {
+            "units": 144,
+            "units_with_both_poles": 28,
+            "proxy_blocks_with_both_poles": 10,
+            "blocks": 20,
+            "units_in_shared_cells": 144,
+            "blocks_in_shared_cells": 20
+          }
+        },
+        "score_overlap": [
+          [
+            -0.5723148022204246,
+            0.3775976595332711
+          ],
+          [
+            -0.6702659544627243,
+            0.5446787735295815
+          ]
+        ],
+        "locality_cells": 17,
+        "fitted_units": 1243,
+        "fits": {
+          "direct": {
+            "contrasts": {
+              "direct": {
+                "mode": 0.5881963607749059,
+                "standard_error": 0.21145155349152606,
+                "approximate_interval_95": [
+                  0.1737589314564701,
+                  1.0026337900933417
+                ]
+              }
+            },
+            "maximum_absolute_gradient": 2.568939070357601e-07,
+            "minimum_curvature": 0.06550831679456441
+          },
+          "profile": {
+            "contrasts": {
+              "consensus": {
+                "mode": 0.6341244039723886,
+                "standard_error": 0.21029817539526302,
+                "approximate_interval_95": [
+                  0.22194755418318568,
+                  1.0463012537615914
+                ]
+              }
+            },
+            "maximum_absolute_gradient": 5.823514991898371e-07,
+            "minimum_curvature": 0.06540404481890393
+          }
+        }
+      },
+      "tar_site_omissions": [
+        {
+          "omitted_tar_sites": [
+            "L1982:8199"
+          ],
+          "archaeological_support": {
+            "sites": 5,
+            "position_groups": 5,
+            "source_groups": 6
+          },
+          "maximum_projection_error": 1.9012569296705806e-15,
+          "shared_cells": 11,
+          "focal_support": {
+            "R1b_U106": {
+              "units": 152,
+              "units_with_both_poles": 14,
+              "proxy_blocks_with_both_poles": 13,
+              "blocks": 37,
+              "units_in_shared_cells": 152,
+              "blocks_in_shared_cells": 37
+            },
+            "R1a_Z284": {
+              "units": 144,
+              "units_with_both_poles": 22,
+              "proxy_blocks_with_both_poles": 8,
+              "blocks": 20,
+              "units_in_shared_cells": 144,
+              "blocks_in_shared_cells": 20
+            }
+          },
+          "score_overlap": [
+            [
+              -0.5709698357609974,
+              0.3967747157686234
+            ],
+            [
+              -0.6704726580912759,
+              0.5426896515547797
+            ]
+          ],
+          "locality_cells": 17,
+          "fitted_units": 1243,
+          "fits": {
+            "direct": {
+              "contrasts": {
+                "direct": {
+                  "mode": 0.6204531399116016,
+                  "standard_error": 0.21656254423964902,
+                  "approximate_interval_95": [
+                    0.19599835280152733,
+                    1.0449079270216757
+                  ]
+                }
+              },
+              "maximum_absolute_gradient": 4.178177306357611e-07,
+              "minimum_curvature": 0.0660754263110577
+            },
+            "profile": {
+              "contrasts": {
+                "consensus": {
+                  "mode": 0.6356620422852312,
+                  "standard_error": 0.21081779359030722,
+                  "approximate_interval_95": [
+                    0.22246675954802997,
+                    1.0488573250224325
+                  ]
+                }
+              },
+              "maximum_absolute_gradient": 7.895671623181499e-07,
+              "minimum_curvature": 0.06559877402947892
+            }
+          }
+        },
+        {
+          "omitted_tar_sites": [
+            "L1940:2245"
+          ],
+          "archaeological_support": {
+            "sites": 5,
+            "position_groups": 5,
+            "source_groups": 6
+          },
+          "maximum_projection_error": 1.7763568394002505e-15,
+          "shared_cells": 11,
+          "focal_support": {
+            "R1b_U106": {
+              "units": 152,
+              "units_with_both_poles": 23,
+              "proxy_blocks_with_both_poles": 17,
+              "blocks": 37,
+              "units_in_shared_cells": 152,
+              "blocks_in_shared_cells": 37
+            },
+            "R1a_Z284": {
+              "units": 144,
+              "units_with_both_poles": 27,
+              "proxy_blocks_with_both_poles": 10,
+              "blocks": 20,
+              "units_in_shared_cells": 144,
+              "blocks_in_shared_cells": 20
+            }
+          },
+          "score_overlap": [
+            [
+              -0.5690240948142798,
+              0.4124502447112477
+            ],
+            [
+              -0.669285455169296,
+              0.5446499899145456
+            ]
+          ],
+          "locality_cells": 17,
+          "fitted_units": 1243,
+          "fits": {
+            "direct": {
+              "contrasts": {
+                "direct": {
+                  "mode": 0.6070639323875616,
+                  "standard_error": 0.21351073100568327,
+                  "approximate_interval_95": [
+                    0.188590589303603,
+                    1.0255372754715202
+                  ]
+                }
+              },
+              "maximum_absolute_gradient": 5.307797691367355e-07,
+              "minimum_curvature": 0.06544361649504932
+            },
+            "profile": {
+              "contrasts": {
+                "consensus": {
+                  "mode": 0.6362078610559156,
+                  "standard_error": 0.21010571969534902,
+                  "approximate_interval_95": [
+                    0.22440821750716367,
+                    1.0480075046046675
+                  ]
+                }
+              },
+              "maximum_absolute_gradient": 6.356920159156232e-07,
+              "minimum_curvature": 0.06538245915804046
+            }
+          }
+        },
+        {
+          "omitted_tar_sites": [
+            "L1982:8199",
+            "L1940:2245"
+          ],
+          "archaeological_support": {
+            "sites": 4,
+            "position_groups": 4,
+            "source_groups": 5
+          },
+          "status": "Below the specified archaeological support threshold"
+        }
+      ],
+      "finer_100km": {
+        "shared_cells": 23,
+        "focal_support": {
+          "R1b_U106": {
+            "units": 152,
+            "units_with_both_poles": 24,
+            "proxy_blocks_with_both_poles": 18,
+            "blocks": 37,
+            "units_in_shared_cells": 130,
+            "blocks_in_shared_cells": 35
+          },
+          "R1a_Z284": {
+            "units": 144,
+            "units_with_both_poles": 28,
+            "proxy_blocks_with_both_poles": 10,
+            "blocks": 20,
+            "units_in_shared_cells": 107,
+            "blocks_in_shared_cells": 20
+          }
+        },
+        "score_overlap": [
+          [
+            -0.36085616650695246,
+            0.34476166114385204
+          ],
+          [
+            -0.4027723245786896,
+            0.38151737956717297
+          ]
+        ],
+        "locality_cells": 47,
+        "fitted_units": 1243,
+        "fits": {
+          "direct": {
+            "contrasts": {
+              "direct": {
+                "mode": 0.7358475243397627,
+                "standard_error": 0.26735087193963214,
+                "approximate_interval_95": [
+                  0.21184944410270357,
+                  1.2598456045768218
+                ]
+              }
+            },
+            "maximum_absolute_gradient": 5.29638021662393e-07,
+            "minimum_curvature": 0.05775541343437278
+          },
+          "profile": {
+            "contrasts": {
+              "consensus": {
+                "mode": 0.750503420657973,
+                "standard_error": 0.28565629369245044,
+                "approximate_interval_95": [
+                  0.19062737306357402,
+                  1.3103794682523722
+                ]
+              }
+            },
+            "maximum_absolute_gradient": 8.589256297319992e-07,
+            "minimum_curvature": 0.05648959317810553
+          }
+        }
+      }
+    }
+  ],
+  "historical_inputs": {
+    "source_specification": "5dc724a8305340f5ccccb296e77887de9d99227158e384846b3707d5af80aa1a",
+    "measurements": "988629150f64d0dceb7fb4dec23d28480001a2478deb401e152cf96d5975175f",
+    "cohort": "3d1c0f3036d975d1c911dbf5e70c483bf9826cdd08c2de8fd8d0c9c07a0b266c",
+    "geography": "bed18cad3adbb31bf7ef81f1422bf910c826b2a640b32cb7004e58dc619a0207",
+    "support": "83321fbbe7ce78ba1cbcd557427091f6a48c7f28aff7d306697d59ce5df6884a",
+    "comparison_specification": "b8408fe72f66d99e0949e27b4de5a75ccd783e4dc95b322c6648c9006a93789c",
+    "later_source_pool": "e5540be8bbda591d47836321f51efeabbf8fa8fd3e39b7f01284ec415f9e0e29"
+  }
+}
